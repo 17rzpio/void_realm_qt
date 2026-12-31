@@ -1,0 +1,24 @@
+{
+    "version": 8,
+    "configurePresets": [
+        {
+            "name": "qt-mingw64-debug",
+            "displayName": "Qt 6.12.1 MinGW 64-bit Debug",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/builds/qt-mingw64-debug",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_CXX_COMPILER": "C:/Qt/Tools/mingw1510_64/bin/g++.exe",
+                "CMAKE_MAKE_PROGRAM": "C:/Qt/Tools/Ninja/ninja.exe",
+                "CMAKE_PREFIX_PATH": "C:/Qt/6.12.1/mingw_64"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "qt-mingw64-debug",
+            "displayName": "Qt MinGW 64-bit Debug",
+            "configurePreset": "qt-mingw64-debug"
+        }
+    ]
+}
